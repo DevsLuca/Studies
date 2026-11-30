@@ -173,8 +173,6 @@ Added one at a time, only `fp` and `wincon` helped clearly. Together, the six gr
 
 ### 👥 Team Rocket
 
-*Member 1* · *Member 2* · *Member 3*
-
-*Prepare for trouble… and make it double-checked.* 🚀
+*Prepare for trouble… and make it double!* 🚀
 
 </div>
