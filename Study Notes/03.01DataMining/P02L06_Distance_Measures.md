@@ -170,7 +170,7 @@ Positions where **both are 0 are ignored**. That's the key property for sparse d
 
 Cosine distance applies to spaces where points are **vectors**: Euclidean spaces, and also spaces of integer or Boolean vectors. Two vectors can be thought of as directions from the origin. The **cosine distance** is the **angle** between them, computed through its cosine:
 
-$$\cos \theta = \frac{x \cdot y}{\Vert x\Vert _2\thinspace \Vert y\Vert _2} = \frac{\sum_i x_i y_i}{\sqrt{\sum_i x_i^2}\thickspace \sqrt{\sum_i y_i^2}}, \qquad d(x, y) = \theta = \arccos\negthinspace \left(\frac{x \cdot y}{\Vert x\Vert _2\thinspace \Vert y\Vert _2}\right)$$
+$$\cos \theta = \frac{x \cdot y}{\Vert x\Vert _2\thinspace \Vert y\Vert _2} = \frac{\sum_i x_i y_i}{\sqrt{\sum_i x_i^2}\thinspace \sqrt{\sum_i y_i^2}}, \qquad d(x, y) = \theta = \arccos\negthinspace \left(\frac{x \cdot y}{\Vert x\Vert _2\thinspace \Vert y\Vert _2}\right)$$
 
 The angle lies between 0° (same direction) and 180° (opposite directions). For vectors with no negative entries, such as word counts, it's at most 90°.
 
