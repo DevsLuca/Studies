@@ -470,7 +470,7 @@ The longest-suffix convention matters: *caress* ends in both SS and S; the longe
 
 maps ***replacement*** → ***replac***, but leaves ***cement*** alone (instead of *c*).
 
-*How m is computed:* write the word as consonant groups (C) and vowel groups (V); every word has the form [C](VC)<sup>m</sup>[V]. *replac* = r · e · pl · a · c = C(VC)(VC), so m = 2 > 1: the rule applies. *c* = C, so m = 0: it doesn't.
+*How m is computed:* write the word as consonant groups (C) and vowel groups (V); every word has the form [C] (VC)<sup>m</sup>[V]. *replac* = r · e · pl · a · c = C(VC)(VC), so m = 2 > 1: the rule applies. *c* = C, so m = 0: it doesn't.
 
 **Stems needn't be words** (*poni*, *replac*, *oper*): **the exact stemmed form doesn't matter, only the equivalence classes it forms.** A stemmer is a rule-based way of building the equivalence classes of 2.3.
 
