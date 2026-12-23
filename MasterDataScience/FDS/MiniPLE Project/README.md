@@ -272,7 +272,7 @@ bash run_replicate.sh candidate 1339
 
 ## 📁 What's inside
 
-📄 [Report](2026FDS_TeamRocket_TrackD_Report_final.pdf) · 🎤 [Slides](TrackD_TeamRocket.pdf)
+📄 [Report](2026FDS_TeamRocket_TrackD_Report_final.pdf) · 🎤 [Slides](2026TrackD_TeamRocket.pdf)
 
 ```
 .
@@ -289,7 +289,7 @@ bash run_replicate.sh candidate 1339
 │   └── MiniPLE_colab_candidate_prep.ipynb       applies the patch and builds the candidate data on Colab
 ├── figures/                                     figures used in this README
 ├── 2026FDS_TeamRocket_TrackD_Report_final.pdf   two-page report
-├── TrackD_TeamRocket.pdf                        presentation slides
+├── 2026TrackD_TeamRocket.pdf                    presentation slides
 └── README.md
 ```
 
