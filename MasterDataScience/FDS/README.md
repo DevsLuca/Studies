@@ -2,9 +2,7 @@
 
 # 🚀 Team Rocket · Fundamentals of Data Science 2026
 
-🎓 **Two projects, one approach: state the rule first, then let the data decide.** 📏
-
-Giovanni Rullo · Stefano Lorusso · Luca De Vecchis
+*Giovanni Rullo · Stefano Lorusso · Luca De Vecchis*
 
 </div>
 
