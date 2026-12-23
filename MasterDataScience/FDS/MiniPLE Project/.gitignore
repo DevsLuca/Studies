@@ -1,0 +1,10 @@
+# Large or generated files: never commit these
+data/
+miniple-challenge/
+runs/
+*.pt
+*.bin
+*.safetensors
+*.zip
+.venv/
+__pycache__/
