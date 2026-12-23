@@ -286,21 +286,10 @@ bash run_replicate.sh candidate 1339
 │   ├── MiniPLE_colab_data_prep.ipynb       ☁️ builds and verifies the default (control) data on Colab
 │   └── MiniPLE_colab_candidate_prep.ipynb  ☁️ applies the patch and builds the candidate data on Colab
 ├── figures/                            🖼️ figures used in this README
-├── .gitignore                          🚫 data, runs, checkpoints and the course clone stay out of git
 └── README.md
 ```
 
-> 💾 Data (~6 GB per folder) and checkpoints (1.4 GB each) are not in git: see `.gitignore`.
-
-## 📚 References
-
-- T. Hastie, R. Tibshirani, J. Friedman. *The Elements of Statistical Learning*. Springer, 2nd ed., 2009.
-- G. James, D. Witten, T. Hastie, R. Tibshirani, J. Taylor. *An Introduction to Statistical Learning: With Applications in Python*. Springer, 2023.
-- MiniPLE Challenge contributors. [MiniPLE student challenge](https://github.com/spindro/miniple-challenge), release v1.1.0, 2026.
-- I. Spinelli. *Fundamentals of Data Science*, lecture slides, 2026.
-- Vast.ai. [Vast.ai documentation](https://docs.vast.ai), 2026.
-
-We used Claude (Anthropic) as an AI assistant for code, analysis and drafting, as permitted by the course.
+> 💾 Data (~6 GB per folder) and checkpoints (1.4 GB each) are not in git.
 
 ---
 
