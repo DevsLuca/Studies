@@ -1,0 +1,59 @@
+diff --git a/prepare_data.py b/prepare_data.py
+index b4df763..9300c7f 100644
+--- a/prepare_data.py
++++ b/prepare_data.py
+@@ -381,9 +381,9 @@ def main():
+ 
+     # Budget only the active mixture, with margin for update/cycle rounding.
+     l2_mixed = math.ceil((args.stage1_tokens - args.mix_start_tokens) * 0.75
+-                         + args.decay_tokens * 0.5) + 1_000_000
++                         + args.decay_tokens * (4 / 6)) + 1_000_000
+     l3_each = math.ceil((args.stage1_tokens - args.mix_start_tokens) * 0.125
+-                        + args.decay_tokens * 0.25) + 1_000_000
++                        + args.decay_tokens * (1 / 6)) + 1_000_000
+     l2_targets = [
+         (args.out_dir / "val_l2.bin", args.val_tokens + 1),
+         (args.out_dir / "stage1_l2.bin", args.mix_start_tokens + 1),
+@@ -426,9 +426,9 @@ def main():
+                 "Ultra-FineWeb-L3 English Multi-Style Synthetic": 0.125,
+             },
+             "decay_l3_mix": {
+-                "Ultra-FineWeb L2": 0.50,
+-                "Ultra-FineWeb-L3 English QA Synthetic": 0.25,
+-                "Ultra-FineWeb-L3 English Multi-Style Synthetic": 0.25,
++                "Ultra-FineWeb L2": 4 / 6,
++                "Ultra-FineWeb-L3 English QA Synthetic": 1 / 6,
++                "Ultra-FineWeb-L3 English Multi-Style Synthetic": 1 / 6,
+             },
+         },
+         "datasets": {
+diff --git a/train.py b/train.py
+index 05c24f6..f3ebe0f 100644
+--- a/train.py
++++ b/train.py
+@@ -109,7 +109,7 @@ class DecayMixtureLoader:
+     """
+ 
+     stable_pattern = ("l2", "l2", "l2", "qa", "l2", "l2", "l2", "style")
+-    cooldown_pattern = ("l2", "l2", "qa", "style")
++    cooldown_pattern = ("l2", "l2", "l2", "l2", "qa", "style")
+ 
+     def __init__(self, l2: MemmapTokenLoader, qa: MemmapTokenLoader, style: MemmapTokenLoader):
+         self.loaders = {"l2": l2, "qa": qa, "style": style}
+@@ -592,12 +592,12 @@ def main():
+     expected_stable = {"Ultra-FineWeb L2": 0.75,
+                        "Ultra-FineWeb-L3 English QA Synthetic": 0.125,
+                        "Ultra-FineWeb-L3 English Multi-Style Synthetic": 0.125}
+-    expected_cooldown = {"Ultra-FineWeb L2": 0.5,
+-                         "Ultra-FineWeb-L3 English QA Synthetic": 0.25,
+-                         "Ultra-FineWeb-L3 English Multi-Style Synthetic": 0.25}
++    expected_cooldown = {"Ultra-FineWeb L2": 4 / 6,
++                         "Ultra-FineWeb-L3 English QA Synthetic": 1 / 6,
++                         "Ultra-FineWeb-L3 English Multi-Style Synthetic": 1 / 6}
+     if (curriculum.get("stable_l3_mix") != expected_stable
+             or curriculum.get("decay_l3_mix") != expected_cooldown):
+-        raise ValueError("Prepared data metadata must declare the 75/12.5/12.5 stable and 50/25/25 cooldown mixtures")
++        raise ValueError("Prepared data metadata must declare the 75/12.5/12.5 stable and the Track D cooldown mixture (2/3 L2, 1/6 QA, 1/6 style)")
+     source_microbatches = {"l2": 0, "qa": 0, "style": 0}
+     for steps, pattern in ((stable_mix_steps, DecayMixtureLoader.stable_pattern),
+                            (decay_steps, DecayMixtureLoader.cooldown_pattern)):
