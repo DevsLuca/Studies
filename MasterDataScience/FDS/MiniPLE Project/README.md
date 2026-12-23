@@ -235,29 +235,6 @@ bash eval_candidate.sh
 
 > ☁️ GPUs were rented on [Vast.ai](https://docs.vast.ai); the data were prepared on Google Colab.
 
-## 📁 What's inside
-
-```
-.
-├── rebuild_candidate.sh   🧩 applies the cooldown patch and rebuilds the cooldown files
-├── eval_candidate.sh      📏 frozen CE, full benchmarks and the pre-registered verdict
-├── results/               📊 metrics.jsonl, validation.json, evaluation.json per seed
-├── figures/               🖼️ figures used in this README
-├── report/                📄 two-page report (LaTeX sources + PDF)
-├── slides/                🎤 presentation (PDF)
-└── README.md
-```
-
-## 📚 References
-
-- T. Hastie, R. Tibshirani, J. Friedman. *The Elements of Statistical Learning*. Springer, 2nd ed., 2009.
-- G. James, D. Witten, T. Hastie, R. Tibshirani, J. Taylor. *An Introduction to Statistical Learning: With Applications in Python*. Springer, 2023.
-- MiniPLE Challenge contributors. [MiniPLE student challenge](https://github.com/spindro/miniple-challenge), release v1.1.0, 2026.
-- I. Spinelli. *Fundamentals of Data Science*, lecture slides, 2026.
-- Vast.ai. [Vast.ai documentation](https://docs.vast.ai), 2026.
-
-We used Claude (Anthropic) as an AI assistant for code, analysis and drafting, as permitted by the course.
-
 ---
 
 <div align="center">
