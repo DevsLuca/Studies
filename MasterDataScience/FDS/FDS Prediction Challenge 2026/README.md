@@ -155,7 +155,7 @@ Added one at a time, only `fp` and `wincon` helped clearly. Together, the six gr
 .
 ├── 2026fds-team-rocket-final-model.ipynb   🧪 the full pipeline: EDA → features → experiments → submission
 ├── figures/                                🖼️ figures used in this README
-├── report/                                 📄 one-page report (LaTeX sources + PDF)
+├── challenge report/                       📄 one-page report (LaTeX sources + PDF)
 └── README.md
 ```
 
