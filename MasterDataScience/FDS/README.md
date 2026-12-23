@@ -57,12 +57,6 @@ Giovanni Rullo · Stefano Lorusso · Luca De Vecchis
 
 ---
 
-## 🔬 What the two projects have in common
-
-- 🎯 **Rules before results.** Success criteria and validation schemes were fixed before looking at the final numbers, and kept even when they went against us.
-- 🎲 **Uncertainty is reported, not hidden.** Both projects compare their differences with the noise of the measurement (test-set standard error, seed-to-seed spread).
-- 🔒 **Leakage is the first thing we look for.** Duplicate battles and label-based features in Project 1; identical early training data and verified checksums in Project 2.
-
 ## 📁 What's inside
 
 ```
