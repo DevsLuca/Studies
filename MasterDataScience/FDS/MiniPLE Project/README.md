@@ -169,18 +169,6 @@ bash eval_candidate.sh
 
 > ☁️ We rented the GPUs on [Vast.ai](https://docs.vast.ai) (about 2.3 $ per 10-hour run) and prepared the data on Google Colab.
 
-## 📁 What's inside
-
-```
-.
-├── rebuild_candidate.sh   🧩 applies the cooldown patch and rebuilds the cooldown files
-├── eval_candidate.sh      📏 frozen CE, full benchmarks and the pre-registered verdict
-├── results/               📊 metrics.jsonl, validation.json, evaluation.json per seed
-├── figures/               🖼️ figures used in this README
-├── report/                📄 two-page report (LaTeX sources + PDF)
-└── README.md
-```
-
 ## 🚧 What we couldn't settle
 
 - 🎭 **Better, or just more web-like?** We never measured loss on held-out QA and style text, so we can't separate a general improvement from a closer fit to the web-text validation set.
@@ -192,18 +180,6 @@ bash eval_candidate.sh
 
 - 🍰 The last ~1M tokens of the reference QA and style files were read by **neither** model: a free held-out set for per-source loss.
 - 🔁 Reference runs with seeds 1338 and 1339 would give a properly matched control.
-
----
-
-## 📚 References
-
-- T. Hastie, R. Tibshirani, J. Friedman. *The Elements of Statistical Learning*. Springer, 2nd ed., 2009.
-- G. James, D. Witten, T. Hastie, R. Tibshirani, J. Taylor. *An Introduction to Statistical Learning: With Applications in Python*. Springer, 2023.
-- MiniPLE Challenge contributors. [MiniPLE student challenge](https://github.com/spindro/miniple-challenge), release v1.1.0, 2026.
-- I. Spinelli. *Fundamentals of Data Science*, lecture slides, 2026.
-- Vast.ai. [Vast.ai documentation](https://docs.vast.ai), 2026.
-
-We used Claude (Anthropic) as an AI assistant for code, analysis and drafting, as permitted by the course.
 
 ---
 
