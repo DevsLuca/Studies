@@ -5,12 +5,9 @@
 *MiniPLE Challenge · Track D · Fundamentals of Data Science 2026*
 
 ![Track](https://img.shields.io/badge/MiniPLE-Track%20D%20(data)-4C72B0)
-![Verdict](https://img.shields.io/badge/hypothesis-not%20supported-D64B45)
 ![Main run](https://img.shields.io/badge/main--run%20gain-0.0090%20nat-DD8452)
 ![Mean](https://img.shields.io/badge/3--seed%20mean%20gain-0.0111%20nat-2ea44f)
 ![GPU](https://img.shields.io/badge/GPU-RTX%203090-76B900?logo=nvidia&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-2.8-EE4C2C?logo=pytorch&logoColor=white)
-
 </div>
 
 ## 🎯 The challenge: same model, lower loss
