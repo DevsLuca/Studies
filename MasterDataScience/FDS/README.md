@@ -55,8 +55,6 @@ Giovanni Rullo · Stefano Lorusso · Luca De Vecchis
 
 ➡️ **Details:** [MiniPLE Project/README.md](MiniPLE%20Project/README.md)
 
----
-
 ## 📁 What's inside
 
 ```
