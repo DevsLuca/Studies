@@ -34,9 +34,9 @@ Giovanni Rullo · Stefano Lorusso · Luca De Vecchis
 
 🎮 The *FDS Pokémon Battles Prediction 2026* Kaggle competition gave us real human-vs-human battles: 🧢 Player 1's full team, 👀 Player 2's lead and 📜 the first 30 turns. The task was to predict whether Player 1 wins, using classical machine learning only.
 
-- 🛠️ **What we built:** about 250 numeric and 1,700 sparse features per battle, fed to a 70/30 blend of LightGBM and a strongly regularised logistic regression.
-- 🕵️ **Two findings that shaped the model:** Player 2's faints are often missing from the battle log, and players reuse their teams, so a team's past win rate works as a "player fingerprint" (computed out-of-fold to avoid leakage).
-- 🔬 **How we validated:** every idea was tested on the same 10 cross-validation splits, with log-loss as the guide, and the final pipeline was re-measured on fresh splits.
+- **What we built:** about 250 numeric and 1,700 sparse features per battle, fed to a 70/30 blend of LightGBM and a strongly regularised logistic regression.
+- **Two findings that shaped the model:** Player 2's faints are often missing from the battle log, and players reuse their teams, so a team's past win rate works as a "player fingerprint" (computed out-of-fold to avoid leakage).
+- **How we validated:** every idea was tested on the same 10 cross-validation splits, with log-loss as the guide, and the final pipeline was re-measured on fresh splits.
 
 ➡️ **Details:** [FDS Prediction Challenge 2026/README.md](FDS%20Prediction%20Challenge%202026/README.md)
 
@@ -49,9 +49,9 @@ Giovanni Rullo · Stefano Lorusso · Luca De Vecchis
 
 🖥️ The [MiniPLE challenge](https://github.com/spindro/miniple-challenge) gives every group the same 146.5M-parameter language model, trained from scratch on one RTX 3090 for 3 billion tokens. In Track D, only the training data may change.
 
-- 🔧 **What we changed:** the data mixture of the final training phase (the cooldown), from 🔵 50% web / 🟢 25% QA / 🟠 25% style to 2/3, 1/6, 1/6. Everything else stayed identical and was checked by file checksums.
-- 📊 **What we found:** all three seeds beat the course reference, but the main run's gain (0.0090 nat) missed the 0.01 threshold we set before training, so the hypothesis is **not supported**. With three seeds we cannot tell whether the true gain is above 0.01.
-- 🛡️ **What we checked:** the four benchmarks stayed within their limits, and the reference model re-evaluated on our machine gave exactly the published score.
+- **What we changed:** the data mixture of the final training phase (the cooldown), from 🔵 50% web / 🟢 25% QA / 🟠 25% style to 2/3, 1/6, 1/6. Everything else stayed identical and was checked by file checksums.
+- **What we found:** all three seeds beat the course reference, but the main run's gain (0.0090 nat) missed the 0.01 threshold we set before training, so the hypothesis is **not supported**. With three seeds we cannot tell whether the true gain is above 0.01.
+- **What we checked:** the four benchmarks stayed within their limits, and the reference model re-evaluated on our machine gave exactly the published score.
 
 ➡️ **Details:** [MiniPLE Project/README.md](MiniPLE%20Project/README.md)
 
